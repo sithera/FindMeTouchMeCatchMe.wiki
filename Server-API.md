@@ -1,29 +1,29 @@
-#SERVER API
+# SERVER API
 
-##Replies:
+## Replies:
 
     {
       success: true|false,
       message: "details of reply (string)"
     }
 
-##USERS
+## USERS
 
-###api/user/add
-
-    {
-      token: "token string",
-      mac: "{00:00:00:00:00:00,12:13:13:13:13:13,..}.",
-    }
-
-###api/user/list
+### api/user/add
 
     {
       token: "token string",
       mac: "{00:00:00:00:00:00,12:13:13:13:13:13,..}.",
     }
 
-####REPLY
+### api/user/list
+
+    {
+      token: "token string",
+      mac: "{00:00:00:00:00:00,12:13:13:13:13:13,..}.",
+    }
+
+#### REPLY
 
 Reply is extending of standard reply
 
@@ -41,7 +41,7 @@ Reply is extending of standard reply
       ]
     }
 
-##BEACONS
+## BEACONS
 
 api/beacon/add
 
