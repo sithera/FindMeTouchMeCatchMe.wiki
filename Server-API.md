@@ -10,6 +10,7 @@ Replies:
 ##BEACONS
 
 api/user/add
+
     {
       token: "token string",
       mac: "{00:00:00:00:00:00,12:13:13:13:13:13,..}.",
@@ -18,6 +19,7 @@ api/user/add
 ##USERS
 
 api/beacon/add
+
     {
       token: "token string",
       event: "event id",
