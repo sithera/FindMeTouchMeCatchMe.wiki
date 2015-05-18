@@ -2,10 +2,10 @@
 
 Replies:
 
-{
-  success: true|false,
-  message: "details of reply (string)"
-}
+    {
+      success: true|false,
+      message: "details of reply (string)"
+    }
 
 ##BEACONS
 
