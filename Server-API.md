@@ -1,22 +1,47 @@
 #SERVER API
 
-Replies:
+##Replies:
 
     {
       success: true|false,
       message: "details of reply (string)"
     }
 
-##BEACONS
+##USERS
 
-api/user/add
+###api/user/add
 
     {
       token: "token string",
       mac: "{00:00:00:00:00:00,12:13:13:13:13:13,..}.",
     }
 
-##USERS
+###api/user/list
+
+    {
+      token: "token string",
+      mac: "{00:00:00:00:00:00,12:13:13:13:13:13,..}.",
+    }
+
+####REPLY
+
+Reply is extending of standard reply
+
+    {
+      ...
+      data: [
+        {
+          mac: "mac",
+          time: 2015-04-24 17:39:27.818, // but I would prefer unix timestamp
+          user: "fb user id"
+        },
+        {
+          ...
+        }
+      ]
+    }
+
+##BEACONS
 
 api/beacon/add
 
