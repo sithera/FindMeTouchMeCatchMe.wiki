@@ -13,14 +13,14 @@
 
     {
       token: "token string",
-      mac: "{00:00:00:00:00:00,12:13:13:13:13:13,..}.",
+      mac: "{mac1,mac2,..}.",
     }
 
 ### api/user/list
 
     {
       token: "token string",
-      mac: "{00:00:00:00:00:00,12:13:13:13:13:13,..}.",
+      mac: "{mac1,mac2,..}.",
     }
 
 ###### REPLY
